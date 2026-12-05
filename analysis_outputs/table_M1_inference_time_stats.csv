@@ -1,0 +1,4 @@
+﻿model,n,mean_sec,mean_95ci_low,mean_95ci_high,sd_sec,cv_pct,median_sec,q1_sec,q3_sec,iqr_sec,min_sec,max_sec,total_minutes,first_group_time_sec,extreme_outliers
+Phi-3 Mini,300,14.6,13.73,15.53,8.01,54.8,12.5,9.24,17.64,8.4,4.08,53.0,73.0,22.56,3
+Gemma 2 2B,300,7.71,7.29,8.15,3.87,50.1,6.74,5.05,9.21,4.16,2.0,24.31,38.6,12.9,1
+Mistral 7B,300,41.67,37.28,46.3,39.7,95.3,28.72,17.64,54.4,36.76,5.55,331.82,208.3,136.33,4

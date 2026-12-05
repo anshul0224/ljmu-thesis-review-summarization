@@ -1,0 +1,4 @@
+﻿comparison,ratio_of_means,ratio_of_medians
+Gemma 2 2B vs Phi-3 Mini,0.53,0.54
+Mistral 7B vs Phi-3 Mini,2.85,2.3
+Mistral 7B vs Gemma 2 2B,5.4,4.26

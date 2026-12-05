@@ -1,0 +1,4 @@
+﻿model,summary_words_mean,summary_words_sd,summary_words_median,summary_words_min,summary_words_max,compression_ratio_median,summaries_longer_than_input,novel_bigram_pct_mean,longest_copy_words_median,longest_copy_words_max,output_words_per_sec_median
+Phi-3 Mini,30.5,13.5,27.5,11,110,0.53,42,90.8,2.0,11,2.26
+Gemma 2 2B,29.5,12.2,28.0,7,72,0.53,31,88.1,2.0,10,4.15
+Mistral 7B,41.0,21.3,38.0,8,112,0.69,54,89.0,3.0,11,1.31

@@ -1,0 +1,19 @@
+﻿measure,model,n,mean,sd,median,ci95_low,ci95_high,pct_scored_5
+relevance,Phi-3 Mini,50,4.96,0.198,5.0,4.904,5.0,96.0
+relevance,Gemma 2 2B,50,4.96,0.198,5.0,4.904,5.0,96.0
+relevance,Mistral 7B,50,4.98,0.141,5.0,4.94,5.0,98.0
+faithfulness,Phi-3 Mini,50,4.36,0.898,5.0,4.105,4.615,58.0
+faithfulness,Gemma 2 2B,50,4.46,0.762,5.0,4.244,4.676,60.0
+faithfulness,Mistral 7B,50,4.52,0.707,5.0,4.319,4.721,64.0
+aspect_coverage,Phi-3 Mini,50,4.36,0.722,4.5,4.155,4.565,50.0
+aspect_coverage,Gemma 2 2B,50,4.32,0.683,4.0,4.126,4.514,44.0
+aspect_coverage,Mistral 7B,50,4.7,0.463,5.0,4.568,4.832,70.0
+sentiment_consistency,Phi-3 Mini,50,4.56,0.733,5.0,4.352,4.768,70.0
+sentiment_consistency,Gemma 2 2B,50,4.56,0.733,5.0,4.352,4.768,70.0
+sentiment_consistency,Mistral 7B,50,4.82,0.388,5.0,4.71,4.93,82.0
+readability,Phi-3 Mini,50,4.82,0.388,5.0,4.71,4.93,82.0
+readability,Gemma 2 2B,50,4.78,0.507,5.0,4.636,4.924,82.0
+readability,Mistral 7B,50,4.62,0.635,5.0,4.439,4.801,70.0
+core_quality,Phi-3 Mini,50,4.56,0.504,4.75,4.417,4.703,36.0
+core_quality,Gemma 2 2B,50,4.575,0.438,4.625,4.45,4.7,34.0
+core_quality,Mistral 7B,50,4.755,0.288,4.75,4.673,4.837,48.0

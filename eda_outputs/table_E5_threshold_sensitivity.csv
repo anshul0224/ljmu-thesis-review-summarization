@@ -1,0 +1,6 @@
+﻿threshold,groups,grouped_reviews,ungrouped_reviews,coverage_percent,average_group_size,min_group_size,max_group_size
+0.5,60,137,363,27.4,2.283333333333333,2,5
+0.55,37,81,419,16.2,2.189189189189189,2,5
+0.6,19,41,459,8.200000000000001,2.1578947368421053,2,3
+0.65,10,20,480,4.0,2.0,2,2
+0.7,2,4,496,0.8,2.0,2,2

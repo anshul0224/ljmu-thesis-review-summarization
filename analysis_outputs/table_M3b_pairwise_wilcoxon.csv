@@ -1,0 +1,7 @@
+﻿measure,model_1,model_2,n_pairs,median_1,median_2,mean_difference_1_minus_2,median_difference_1_minus_2,model_1_higher_in,model_2_higher_in,ties,wilcoxon_W,p_value,rank_biserial_r,p_holm
+inference_time_sec,Phi-3 Mini,Gemma 2 2B,300,12.5,6.745,6.889,5.41,300,0,0,0.0,6.08314117623037e-51,1.0,1.824942352869111e-50
+inference_time_sec,Phi-3 Mini,Mistral 7B,300,12.5,28.72,-27.062,-14.61,3,296,1,144.0,3.7577126985952776e-50,-0.9936,3.7577126985952776e-50
+inference_time_sec,Gemma 2 2B,Mistral 7B,300,6.745,28.72,-33.952,-21.84,0,300,0,0.0,6.083483725138431e-51,-1.0,1.824942352869111e-50
+summary_words,Phi-3 Mini,Gemma 2 2B,300,27.5,28.0,0.937,1.0,156,132,12,19606.5,0.39537249956190634,0.0577,0.39537249956190634
+summary_words,Phi-3 Mini,Mistral 7B,300,27.5,38.0,-10.523,-8.0,74,214,12,6834.5,5.037177162699134e-23,-0.6715,1.0074354325398268e-22
+summary_words,Gemma 2 2B,Mistral 7B,300,28.0,38.0,-11.46,-8.0,64,225,11,5737.0,9.808844712926877e-27,-0.7262,2.942653413878063e-26

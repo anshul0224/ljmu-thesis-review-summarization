@@ -1,0 +1,24 @@
+EXPERIMENTAL ENVIRONMENT
+============================================================
+Operating system : Windows 11 (10.0.26300)
+Machine          : AMD64
+CPU              : Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz
+CPU cores        : 2 physical, 4 logical
+RAM              : 7.8 GB
+Python           : 3.13.14
+
+Library versions
+  llama-cpp-python       0.3.36
+  sentence-transformers  6.1.0
+  torch                  2.14.1
+  transformers           5.18.0
+  scikit-learn           1.9.1
+  pandas                 3.0.3
+  numpy                  2.5.0
+  scipy                  1.18.1
+  matplotlib             3.11.2
+
+GGUF model files
+  gemma-2-2b-it-Q4_K_M.gguf                     1.59 GB
+  mistral-7b-instruct-v0.2.Q4_K_M.gguf          4.07 GB
+  Phi-3-mini-4k-instruct-q4.gguf                2.23 GB

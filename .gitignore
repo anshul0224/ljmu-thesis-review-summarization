@@ -1,0 +1,28 @@
+# Model files (GBs) – Hugging Face se download hote hain, GitHub ki 100 MB limit se bade hain
+models/
+*.gguf
+
+# Raw dataset – Hugging Face par public hai (SetFit/amazon_reviews_multi_en)
+amazon_reviews_multi*.csv
+
+# Thesis, Turnitin report, presentation – kisi cloud service par nahi jaane chahiye
+*.pdf
+*.docx
+*.pptx
+
+# Secrets
+.env
+*.key
+
+# Python / editor cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+.vscode/
+
+# Windows files
+Thumbs.db
+desktop.ini
+claude/

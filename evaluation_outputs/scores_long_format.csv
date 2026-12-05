@@ -1,0 +1,901 @@
+﻿group_id,model,metric,score
+14,Phi-3 Mini,relevance,5.0
+32,Phi-3 Mini,relevance,5.0
+135,Phi-3 Mini,relevance,5.0
+162,Phi-3 Mini,relevance,5.0
+197,Phi-3 Mini,relevance,5.0
+230,Phi-3 Mini,relevance,5.0
+250,Phi-3 Mini,relevance,5.0
+257,Phi-3 Mini,relevance,5.0
+298,Phi-3 Mini,relevance,5.0
+328,Phi-3 Mini,relevance,4.0
+428,Phi-3 Mini,relevance,5.0
+430,Phi-3 Mini,relevance,5.0
+458,Phi-3 Mini,relevance,5.0
+544,Phi-3 Mini,relevance,5.0
+585,Phi-3 Mini,relevance,5.0
+598,Phi-3 Mini,relevance,5.0
+658,Phi-3 Mini,relevance,5.0
+685,Phi-3 Mini,relevance,5.0
+702,Phi-3 Mini,relevance,5.0
+742,Phi-3 Mini,relevance,5.0
+777,Phi-3 Mini,relevance,5.0
+823,Phi-3 Mini,relevance,5.0
+938,Phi-3 Mini,relevance,5.0
+972,Phi-3 Mini,relevance,5.0
+995,Phi-3 Mini,relevance,5.0
+1080,Phi-3 Mini,relevance,5.0
+1099,Phi-3 Mini,relevance,5.0
+1115,Phi-3 Mini,relevance,5.0
+1135,Phi-3 Mini,relevance,5.0
+1138,Phi-3 Mini,relevance,5.0
+1195,Phi-3 Mini,relevance,5.0
+1303,Phi-3 Mini,relevance,5.0
+1338,Phi-3 Mini,relevance,5.0
+1368,Phi-3 Mini,relevance,5.0
+1394,Phi-3 Mini,relevance,5.0
+1416,Phi-3 Mini,relevance,5.0
+1438,Phi-3 Mini,relevance,5.0
+1483,Phi-3 Mini,relevance,4.0
+1488,Phi-3 Mini,relevance,5.0
+1495,Phi-3 Mini,relevance,5.0
+1527,Phi-3 Mini,relevance,5.0
+1528,Phi-3 Mini,relevance,5.0
+1532,Phi-3 Mini,relevance,5.0
+1555,Phi-3 Mini,relevance,5.0
+1560,Phi-3 Mini,relevance,5.0
+1570,Phi-3 Mini,relevance,5.0
+1590,Phi-3 Mini,relevance,5.0
+1610,Phi-3 Mini,relevance,5.0
+1693,Phi-3 Mini,relevance,5.0
+1697,Phi-3 Mini,relevance,5.0
+14,Phi-3 Mini,faithfulness,2.0
+32,Phi-3 Mini,faithfulness,5.0
+135,Phi-3 Mini,faithfulness,4.0
+162,Phi-3 Mini,faithfulness,4.0
+197,Phi-3 Mini,faithfulness,5.0
+230,Phi-3 Mini,faithfulness,5.0
+250,Phi-3 Mini,faithfulness,5.0
+257,Phi-3 Mini,faithfulness,5.0
+298,Phi-3 Mini,faithfulness,5.0
+328,Phi-3 Mini,faithfulness,2.0
+428,Phi-3 Mini,faithfulness,4.0
+430,Phi-3 Mini,faithfulness,4.0
+458,Phi-3 Mini,faithfulness,5.0
+544,Phi-3 Mini,faithfulness,3.0
+585,Phi-3 Mini,faithfulness,5.0
+598,Phi-3 Mini,faithfulness,5.0
+658,Phi-3 Mini,faithfulness,3.0
+685,Phi-3 Mini,faithfulness,4.0
+702,Phi-3 Mini,faithfulness,5.0
+742,Phi-3 Mini,faithfulness,5.0
+777,Phi-3 Mini,faithfulness,3.0
+823,Phi-3 Mini,faithfulness,4.0
+938,Phi-3 Mini,faithfulness,5.0
+972,Phi-3 Mini,faithfulness,2.0
+995,Phi-3 Mini,faithfulness,4.0
+1080,Phi-3 Mini,faithfulness,4.0
+1099,Phi-3 Mini,faithfulness,5.0
+1115,Phi-3 Mini,faithfulness,5.0
+1135,Phi-3 Mini,faithfulness,3.0
+1138,Phi-3 Mini,faithfulness,3.0
+1195,Phi-3 Mini,faithfulness,4.0
+1303,Phi-3 Mini,faithfulness,4.0
+1338,Phi-3 Mini,faithfulness,5.0
+1368,Phi-3 Mini,faithfulness,4.0
+1394,Phi-3 Mini,faithfulness,5.0
+1416,Phi-3 Mini,faithfulness,5.0
+1438,Phi-3 Mini,faithfulness,5.0
+1483,Phi-3 Mini,faithfulness,4.0
+1488,Phi-3 Mini,faithfulness,5.0
+1495,Phi-3 Mini,faithfulness,5.0
+1527,Phi-3 Mini,faithfulness,4.0
+1528,Phi-3 Mini,faithfulness,5.0
+1532,Phi-3 Mini,faithfulness,5.0
+1555,Phi-3 Mini,faithfulness,5.0
+1560,Phi-3 Mini,faithfulness,5.0
+1570,Phi-3 Mini,faithfulness,5.0
+1590,Phi-3 Mini,faithfulness,5.0
+1610,Phi-3 Mini,faithfulness,5.0
+1693,Phi-3 Mini,faithfulness,5.0
+1697,Phi-3 Mini,faithfulness,5.0
+14,Phi-3 Mini,aspect_coverage,4.0
+32,Phi-3 Mini,aspect_coverage,4.0
+135,Phi-3 Mini,aspect_coverage,3.0
+162,Phi-3 Mini,aspect_coverage,3.0
+197,Phi-3 Mini,aspect_coverage,3.0
+230,Phi-3 Mini,aspect_coverage,5.0
+250,Phi-3 Mini,aspect_coverage,5.0
+257,Phi-3 Mini,aspect_coverage,4.0
+298,Phi-3 Mini,aspect_coverage,5.0
+328,Phi-3 Mini,aspect_coverage,3.0
+428,Phi-3 Mini,aspect_coverage,4.0
+430,Phi-3 Mini,aspect_coverage,4.0
+458,Phi-3 Mini,aspect_coverage,4.0
+544,Phi-3 Mini,aspect_coverage,5.0
+585,Phi-3 Mini,aspect_coverage,4.0
+598,Phi-3 Mini,aspect_coverage,5.0
+658,Phi-3 Mini,aspect_coverage,3.0
+685,Phi-3 Mini,aspect_coverage,5.0
+702,Phi-3 Mini,aspect_coverage,5.0
+742,Phi-3 Mini,aspect_coverage,5.0
+777,Phi-3 Mini,aspect_coverage,3.0
+823,Phi-3 Mini,aspect_coverage,5.0
+938,Phi-3 Mini,aspect_coverage,5.0
+972,Phi-3 Mini,aspect_coverage,4.0
+995,Phi-3 Mini,aspect_coverage,4.0
+1080,Phi-3 Mini,aspect_coverage,4.0
+1099,Phi-3 Mini,aspect_coverage,5.0
+1115,Phi-3 Mini,aspect_coverage,4.0
+1135,Phi-3 Mini,aspect_coverage,4.0
+1138,Phi-3 Mini,aspect_coverage,4.0
+1195,Phi-3 Mini,aspect_coverage,4.0
+1303,Phi-3 Mini,aspect_coverage,5.0
+1338,Phi-3 Mini,aspect_coverage,5.0
+1368,Phi-3 Mini,aspect_coverage,5.0
+1394,Phi-3 Mini,aspect_coverage,5.0
+1416,Phi-3 Mini,aspect_coverage,5.0
+1438,Phi-3 Mini,aspect_coverage,5.0
+1483,Phi-3 Mini,aspect_coverage,4.0
+1488,Phi-3 Mini,aspect_coverage,5.0
+1495,Phi-3 Mini,aspect_coverage,5.0
+1527,Phi-3 Mini,aspect_coverage,4.0
+1528,Phi-3 Mini,aspect_coverage,5.0
+1532,Phi-3 Mini,aspect_coverage,5.0
+1555,Phi-3 Mini,aspect_coverage,5.0
+1560,Phi-3 Mini,aspect_coverage,4.0
+1570,Phi-3 Mini,aspect_coverage,5.0
+1590,Phi-3 Mini,aspect_coverage,5.0
+1610,Phi-3 Mini,aspect_coverage,4.0
+1693,Phi-3 Mini,aspect_coverage,5.0
+1697,Phi-3 Mini,aspect_coverage,3.0
+14,Phi-3 Mini,sentiment_consistency,3.0
+32,Phi-3 Mini,sentiment_consistency,5.0
+135,Phi-3 Mini,sentiment_consistency,4.0
+162,Phi-3 Mini,sentiment_consistency,3.0
+197,Phi-3 Mini,sentiment_consistency,4.0
+230,Phi-3 Mini,sentiment_consistency,4.0
+250,Phi-3 Mini,sentiment_consistency,5.0
+257,Phi-3 Mini,sentiment_consistency,3.0
+298,Phi-3 Mini,sentiment_consistency,5.0
+328,Phi-3 Mini,sentiment_consistency,3.0
+428,Phi-3 Mini,sentiment_consistency,5.0
+430,Phi-3 Mini,sentiment_consistency,5.0
+458,Phi-3 Mini,sentiment_consistency,5.0
+544,Phi-3 Mini,sentiment_consistency,4.0
+585,Phi-3 Mini,sentiment_consistency,5.0
+598,Phi-3 Mini,sentiment_consistency,5.0
+658,Phi-3 Mini,sentiment_consistency,4.0
+685,Phi-3 Mini,sentiment_consistency,5.0
+702,Phi-3 Mini,sentiment_consistency,5.0
+742,Phi-3 Mini,sentiment_consistency,5.0
+777,Phi-3 Mini,sentiment_consistency,4.0
+823,Phi-3 Mini,sentiment_consistency,5.0
+938,Phi-3 Mini,sentiment_consistency,5.0
+972,Phi-3 Mini,sentiment_consistency,3.0
+995,Phi-3 Mini,sentiment_consistency,5.0
+1080,Phi-3 Mini,sentiment_consistency,5.0
+1099,Phi-3 Mini,sentiment_consistency,5.0
+1115,Phi-3 Mini,sentiment_consistency,5.0
+1135,Phi-3 Mini,sentiment_consistency,5.0
+1138,Phi-3 Mini,sentiment_consistency,3.0
+1195,Phi-3 Mini,sentiment_consistency,5.0
+1303,Phi-3 Mini,sentiment_consistency,5.0
+1338,Phi-3 Mini,sentiment_consistency,5.0
+1368,Phi-3 Mini,sentiment_consistency,5.0
+1394,Phi-3 Mini,sentiment_consistency,5.0
+1416,Phi-3 Mini,sentiment_consistency,4.0
+1438,Phi-3 Mini,sentiment_consistency,5.0
+1483,Phi-3 Mini,sentiment_consistency,5.0
+1488,Phi-3 Mini,sentiment_consistency,5.0
+1495,Phi-3 Mini,sentiment_consistency,5.0
+1527,Phi-3 Mini,sentiment_consistency,3.0
+1528,Phi-3 Mini,sentiment_consistency,5.0
+1532,Phi-3 Mini,sentiment_consistency,5.0
+1555,Phi-3 Mini,sentiment_consistency,5.0
+1560,Phi-3 Mini,sentiment_consistency,5.0
+1570,Phi-3 Mini,sentiment_consistency,5.0
+1590,Phi-3 Mini,sentiment_consistency,5.0
+1610,Phi-3 Mini,sentiment_consistency,5.0
+1693,Phi-3 Mini,sentiment_consistency,5.0
+1697,Phi-3 Mini,sentiment_consistency,4.0
+14,Phi-3 Mini,readability,5.0
+32,Phi-3 Mini,readability,5.0
+135,Phi-3 Mini,readability,5.0
+162,Phi-3 Mini,readability,5.0
+197,Phi-3 Mini,readability,5.0
+230,Phi-3 Mini,readability,5.0
+250,Phi-3 Mini,readability,5.0
+257,Phi-3 Mini,readability,5.0
+298,Phi-3 Mini,readability,5.0
+328,Phi-3 Mini,readability,5.0
+428,Phi-3 Mini,readability,4.0
+430,Phi-3 Mini,readability,5.0
+458,Phi-3 Mini,readability,5.0
+544,Phi-3 Mini,readability,4.0
+585,Phi-3 Mini,readability,5.0
+598,Phi-3 Mini,readability,5.0
+658,Phi-3 Mini,readability,5.0
+685,Phi-3 Mini,readability,5.0
+702,Phi-3 Mini,readability,4.0
+742,Phi-3 Mini,readability,5.0
+777,Phi-3 Mini,readability,5.0
+823,Phi-3 Mini,readability,4.0
+938,Phi-3 Mini,readability,5.0
+972,Phi-3 Mini,readability,4.0
+995,Phi-3 Mini,readability,5.0
+1080,Phi-3 Mini,readability,5.0
+1099,Phi-3 Mini,readability,5.0
+1115,Phi-3 Mini,readability,5.0
+1135,Phi-3 Mini,readability,5.0
+1138,Phi-3 Mini,readability,4.0
+1195,Phi-3 Mini,readability,5.0
+1303,Phi-3 Mini,readability,5.0
+1338,Phi-3 Mini,readability,5.0
+1368,Phi-3 Mini,readability,5.0
+1394,Phi-3 Mini,readability,5.0
+1416,Phi-3 Mini,readability,5.0
+1438,Phi-3 Mini,readability,5.0
+1483,Phi-3 Mini,readability,4.0
+1488,Phi-3 Mini,readability,4.0
+1495,Phi-3 Mini,readability,5.0
+1527,Phi-3 Mini,readability,5.0
+1528,Phi-3 Mini,readability,5.0
+1532,Phi-3 Mini,readability,5.0
+1555,Phi-3 Mini,readability,5.0
+1560,Phi-3 Mini,readability,4.0
+1570,Phi-3 Mini,readability,5.0
+1590,Phi-3 Mini,readability,5.0
+1610,Phi-3 Mini,readability,5.0
+1693,Phi-3 Mini,readability,5.0
+1697,Phi-3 Mini,readability,5.0
+14,Gemma 2 2B,relevance,5.0
+32,Gemma 2 2B,relevance,5.0
+135,Gemma 2 2B,relevance,5.0
+162,Gemma 2 2B,relevance,5.0
+197,Gemma 2 2B,relevance,5.0
+230,Gemma 2 2B,relevance,5.0
+250,Gemma 2 2B,relevance,5.0
+257,Gemma 2 2B,relevance,5.0
+298,Gemma 2 2B,relevance,5.0
+328,Gemma 2 2B,relevance,4.0
+428,Gemma 2 2B,relevance,5.0
+430,Gemma 2 2B,relevance,5.0
+458,Gemma 2 2B,relevance,5.0
+544,Gemma 2 2B,relevance,5.0
+585,Gemma 2 2B,relevance,5.0
+598,Gemma 2 2B,relevance,5.0
+658,Gemma 2 2B,relevance,5.0
+685,Gemma 2 2B,relevance,5.0
+702,Gemma 2 2B,relevance,5.0
+742,Gemma 2 2B,relevance,5.0
+777,Gemma 2 2B,relevance,5.0
+823,Gemma 2 2B,relevance,5.0
+938,Gemma 2 2B,relevance,5.0
+972,Gemma 2 2B,relevance,5.0
+995,Gemma 2 2B,relevance,5.0
+1080,Gemma 2 2B,relevance,5.0
+1099,Gemma 2 2B,relevance,5.0
+1115,Gemma 2 2B,relevance,4.0
+1135,Gemma 2 2B,relevance,5.0
+1138,Gemma 2 2B,relevance,5.0
+1195,Gemma 2 2B,relevance,5.0
+1303,Gemma 2 2B,relevance,5.0
+1338,Gemma 2 2B,relevance,5.0
+1368,Gemma 2 2B,relevance,5.0
+1394,Gemma 2 2B,relevance,5.0
+1416,Gemma 2 2B,relevance,5.0
+1438,Gemma 2 2B,relevance,5.0
+1483,Gemma 2 2B,relevance,5.0
+1488,Gemma 2 2B,relevance,5.0
+1495,Gemma 2 2B,relevance,5.0
+1527,Gemma 2 2B,relevance,5.0
+1528,Gemma 2 2B,relevance,5.0
+1532,Gemma 2 2B,relevance,5.0
+1555,Gemma 2 2B,relevance,5.0
+1560,Gemma 2 2B,relevance,5.0
+1570,Gemma 2 2B,relevance,5.0
+1590,Gemma 2 2B,relevance,5.0
+1610,Gemma 2 2B,relevance,5.0
+1693,Gemma 2 2B,relevance,5.0
+1697,Gemma 2 2B,relevance,5.0
+14,Gemma 2 2B,faithfulness,3.0
+32,Gemma 2 2B,faithfulness,3.0
+135,Gemma 2 2B,faithfulness,5.0
+162,Gemma 2 2B,faithfulness,4.0
+197,Gemma 2 2B,faithfulness,5.0
+230,Gemma 2 2B,faithfulness,5.0
+250,Gemma 2 2B,faithfulness,5.0
+257,Gemma 2 2B,faithfulness,3.0
+298,Gemma 2 2B,faithfulness,5.0
+328,Gemma 2 2B,faithfulness,4.0
+428,Gemma 2 2B,faithfulness,5.0
+430,Gemma 2 2B,faithfulness,4.0
+458,Gemma 2 2B,faithfulness,5.0
+544,Gemma 2 2B,faithfulness,4.0
+585,Gemma 2 2B,faithfulness,5.0
+598,Gemma 2 2B,faithfulness,5.0
+658,Gemma 2 2B,faithfulness,2.0
+685,Gemma 2 2B,faithfulness,3.0
+702,Gemma 2 2B,faithfulness,4.0
+742,Gemma 2 2B,faithfulness,5.0
+777,Gemma 2 2B,faithfulness,5.0
+823,Gemma 2 2B,faithfulness,5.0
+938,Gemma 2 2B,faithfulness,5.0
+972,Gemma 2 2B,faithfulness,5.0
+995,Gemma 2 2B,faithfulness,4.0
+1080,Gemma 2 2B,faithfulness,4.0
+1099,Gemma 2 2B,faithfulness,5.0
+1115,Gemma 2 2B,faithfulness,5.0
+1135,Gemma 2 2B,faithfulness,5.0
+1138,Gemma 2 2B,faithfulness,4.0
+1195,Gemma 2 2B,faithfulness,5.0
+1303,Gemma 2 2B,faithfulness,5.0
+1338,Gemma 2 2B,faithfulness,5.0
+1368,Gemma 2 2B,faithfulness,5.0
+1394,Gemma 2 2B,faithfulness,4.0
+1416,Gemma 2 2B,faithfulness,5.0
+1438,Gemma 2 2B,faithfulness,5.0
+1483,Gemma 2 2B,faithfulness,5.0
+1488,Gemma 2 2B,faithfulness,4.0
+1495,Gemma 2 2B,faithfulness,5.0
+1527,Gemma 2 2B,faithfulness,4.0
+1528,Gemma 2 2B,faithfulness,4.0
+1532,Gemma 2 2B,faithfulness,5.0
+1555,Gemma 2 2B,faithfulness,4.0
+1560,Gemma 2 2B,faithfulness,5.0
+1570,Gemma 2 2B,faithfulness,4.0
+1590,Gemma 2 2B,faithfulness,5.0
+1610,Gemma 2 2B,faithfulness,3.0
+1693,Gemma 2 2B,faithfulness,5.0
+1697,Gemma 2 2B,faithfulness,5.0
+14,Gemma 2 2B,aspect_coverage,4.0
+32,Gemma 2 2B,aspect_coverage,5.0
+135,Gemma 2 2B,aspect_coverage,4.0
+162,Gemma 2 2B,aspect_coverage,4.0
+197,Gemma 2 2B,aspect_coverage,3.0
+230,Gemma 2 2B,aspect_coverage,4.0
+250,Gemma 2 2B,aspect_coverage,5.0
+257,Gemma 2 2B,aspect_coverage,3.0
+298,Gemma 2 2B,aspect_coverage,4.0
+328,Gemma 2 2B,aspect_coverage,3.0
+428,Gemma 2 2B,aspect_coverage,5.0
+430,Gemma 2 2B,aspect_coverage,4.0
+458,Gemma 2 2B,aspect_coverage,4.0
+544,Gemma 2 2B,aspect_coverage,4.0
+585,Gemma 2 2B,aspect_coverage,5.0
+598,Gemma 2 2B,aspect_coverage,5.0
+658,Gemma 2 2B,aspect_coverage,3.0
+685,Gemma 2 2B,aspect_coverage,5.0
+702,Gemma 2 2B,aspect_coverage,4.0
+742,Gemma 2 2B,aspect_coverage,5.0
+777,Gemma 2 2B,aspect_coverage,3.0
+823,Gemma 2 2B,aspect_coverage,5.0
+938,Gemma 2 2B,aspect_coverage,4.0
+972,Gemma 2 2B,aspect_coverage,5.0
+995,Gemma 2 2B,aspect_coverage,4.0
+1080,Gemma 2 2B,aspect_coverage,5.0
+1099,Gemma 2 2B,aspect_coverage,5.0
+1115,Gemma 2 2B,aspect_coverage,4.0
+1135,Gemma 2 2B,aspect_coverage,4.0
+1138,Gemma 2 2B,aspect_coverage,4.0
+1195,Gemma 2 2B,aspect_coverage,4.0
+1303,Gemma 2 2B,aspect_coverage,5.0
+1338,Gemma 2 2B,aspect_coverage,5.0
+1368,Gemma 2 2B,aspect_coverage,4.0
+1394,Gemma 2 2B,aspect_coverage,4.0
+1416,Gemma 2 2B,aspect_coverage,5.0
+1438,Gemma 2 2B,aspect_coverage,4.0
+1483,Gemma 2 2B,aspect_coverage,5.0
+1488,Gemma 2 2B,aspect_coverage,3.0
+1495,Gemma 2 2B,aspect_coverage,5.0
+1527,Gemma 2 2B,aspect_coverage,4.0
+1528,Gemma 2 2B,aspect_coverage,4.0
+1532,Gemma 2 2B,aspect_coverage,5.0
+1555,Gemma 2 2B,aspect_coverage,4.0
+1560,Gemma 2 2B,aspect_coverage,5.0
+1570,Gemma 2 2B,aspect_coverage,5.0
+1590,Gemma 2 2B,aspect_coverage,5.0
+1610,Gemma 2 2B,aspect_coverage,5.0
+1693,Gemma 2 2B,aspect_coverage,5.0
+1697,Gemma 2 2B,aspect_coverage,4.0
+14,Gemma 2 2B,sentiment_consistency,3.0
+32,Gemma 2 2B,sentiment_consistency,4.0
+135,Gemma 2 2B,sentiment_consistency,5.0
+162,Gemma 2 2B,sentiment_consistency,3.0
+197,Gemma 2 2B,sentiment_consistency,4.0
+230,Gemma 2 2B,sentiment_consistency,4.0
+250,Gemma 2 2B,sentiment_consistency,5.0
+257,Gemma 2 2B,sentiment_consistency,3.0
+298,Gemma 2 2B,sentiment_consistency,5.0
+328,Gemma 2 2B,sentiment_consistency,4.0
+428,Gemma 2 2B,sentiment_consistency,5.0
+430,Gemma 2 2B,sentiment_consistency,5.0
+458,Gemma 2 2B,sentiment_consistency,4.0
+544,Gemma 2 2B,sentiment_consistency,5.0
+585,Gemma 2 2B,sentiment_consistency,5.0
+598,Gemma 2 2B,sentiment_consistency,5.0
+658,Gemma 2 2B,sentiment_consistency,3.0
+685,Gemma 2 2B,sentiment_consistency,5.0
+702,Gemma 2 2B,sentiment_consistency,5.0
+742,Gemma 2 2B,sentiment_consistency,5.0
+777,Gemma 2 2B,sentiment_consistency,5.0
+823,Gemma 2 2B,sentiment_consistency,5.0
+938,Gemma 2 2B,sentiment_consistency,5.0
+972,Gemma 2 2B,sentiment_consistency,5.0
+995,Gemma 2 2B,sentiment_consistency,5.0
+1080,Gemma 2 2B,sentiment_consistency,5.0
+1099,Gemma 2 2B,sentiment_consistency,5.0
+1115,Gemma 2 2B,sentiment_consistency,5.0
+1135,Gemma 2 2B,sentiment_consistency,5.0
+1138,Gemma 2 2B,sentiment_consistency,3.0
+1195,Gemma 2 2B,sentiment_consistency,5.0
+1303,Gemma 2 2B,sentiment_consistency,5.0
+1338,Gemma 2 2B,sentiment_consistency,5.0
+1368,Gemma 2 2B,sentiment_consistency,5.0
+1394,Gemma 2 2B,sentiment_consistency,5.0
+1416,Gemma 2 2B,sentiment_consistency,5.0
+1438,Gemma 2 2B,sentiment_consistency,5.0
+1483,Gemma 2 2B,sentiment_consistency,5.0
+1488,Gemma 2 2B,sentiment_consistency,5.0
+1495,Gemma 2 2B,sentiment_consistency,5.0
+1527,Gemma 2 2B,sentiment_consistency,5.0
+1528,Gemma 2 2B,sentiment_consistency,4.0
+1532,Gemma 2 2B,sentiment_consistency,5.0
+1555,Gemma 2 2B,sentiment_consistency,3.0
+1560,Gemma 2 2B,sentiment_consistency,5.0
+1570,Gemma 2 2B,sentiment_consistency,4.0
+1590,Gemma 2 2B,sentiment_consistency,5.0
+1610,Gemma 2 2B,sentiment_consistency,3.0
+1693,Gemma 2 2B,sentiment_consistency,5.0
+1697,Gemma 2 2B,sentiment_consistency,4.0
+14,Gemma 2 2B,readability,5.0
+32,Gemma 2 2B,readability,5.0
+135,Gemma 2 2B,readability,5.0
+162,Gemma 2 2B,readability,5.0
+197,Gemma 2 2B,readability,5.0
+230,Gemma 2 2B,readability,5.0
+250,Gemma 2 2B,readability,5.0
+257,Gemma 2 2B,readability,5.0
+298,Gemma 2 2B,readability,5.0
+328,Gemma 2 2B,readability,4.0
+428,Gemma 2 2B,readability,5.0
+430,Gemma 2 2B,readability,5.0
+458,Gemma 2 2B,readability,4.0
+544,Gemma 2 2B,readability,5.0
+585,Gemma 2 2B,readability,5.0
+598,Gemma 2 2B,readability,5.0
+658,Gemma 2 2B,readability,4.0
+685,Gemma 2 2B,readability,5.0
+702,Gemma 2 2B,readability,5.0
+742,Gemma 2 2B,readability,5.0
+777,Gemma 2 2B,readability,5.0
+823,Gemma 2 2B,readability,5.0
+938,Gemma 2 2B,readability,5.0
+972,Gemma 2 2B,readability,5.0
+995,Gemma 2 2B,readability,5.0
+1080,Gemma 2 2B,readability,5.0
+1099,Gemma 2 2B,readability,5.0
+1115,Gemma 2 2B,readability,3.0
+1135,Gemma 2 2B,readability,4.0
+1138,Gemma 2 2B,readability,5.0
+1195,Gemma 2 2B,readability,5.0
+1303,Gemma 2 2B,readability,5.0
+1338,Gemma 2 2B,readability,4.0
+1368,Gemma 2 2B,readability,4.0
+1394,Gemma 2 2B,readability,5.0
+1416,Gemma 2 2B,readability,5.0
+1438,Gemma 2 2B,readability,5.0
+1483,Gemma 2 2B,readability,5.0
+1488,Gemma 2 2B,readability,5.0
+1495,Gemma 2 2B,readability,5.0
+1527,Gemma 2 2B,readability,5.0
+1528,Gemma 2 2B,readability,5.0
+1532,Gemma 2 2B,readability,5.0
+1555,Gemma 2 2B,readability,3.0
+1560,Gemma 2 2B,readability,4.0
+1570,Gemma 2 2B,readability,5.0
+1590,Gemma 2 2B,readability,5.0
+1610,Gemma 2 2B,readability,5.0
+1693,Gemma 2 2B,readability,5.0
+1697,Gemma 2 2B,readability,5.0
+14,Mistral 7B,relevance,5.0
+32,Mistral 7B,relevance,5.0
+135,Mistral 7B,relevance,5.0
+162,Mistral 7B,relevance,4.0
+197,Mistral 7B,relevance,5.0
+230,Mistral 7B,relevance,5.0
+250,Mistral 7B,relevance,5.0
+257,Mistral 7B,relevance,5.0
+298,Mistral 7B,relevance,5.0
+328,Mistral 7B,relevance,5.0
+428,Mistral 7B,relevance,5.0
+430,Mistral 7B,relevance,5.0
+458,Mistral 7B,relevance,5.0
+544,Mistral 7B,relevance,5.0
+585,Mistral 7B,relevance,5.0
+598,Mistral 7B,relevance,5.0
+658,Mistral 7B,relevance,5.0
+685,Mistral 7B,relevance,5.0
+702,Mistral 7B,relevance,5.0
+742,Mistral 7B,relevance,5.0
+777,Mistral 7B,relevance,5.0
+823,Mistral 7B,relevance,5.0
+938,Mistral 7B,relevance,5.0
+972,Mistral 7B,relevance,5.0
+995,Mistral 7B,relevance,5.0
+1080,Mistral 7B,relevance,5.0
+1099,Mistral 7B,relevance,5.0
+1115,Mistral 7B,relevance,5.0
+1135,Mistral 7B,relevance,5.0
+1138,Mistral 7B,relevance,5.0
+1195,Mistral 7B,relevance,5.0
+1303,Mistral 7B,relevance,5.0
+1338,Mistral 7B,relevance,5.0
+1368,Mistral 7B,relevance,5.0
+1394,Mistral 7B,relevance,5.0
+1416,Mistral 7B,relevance,5.0
+1438,Mistral 7B,relevance,5.0
+1483,Mistral 7B,relevance,5.0
+1488,Mistral 7B,relevance,5.0
+1495,Mistral 7B,relevance,5.0
+1527,Mistral 7B,relevance,5.0
+1528,Mistral 7B,relevance,5.0
+1532,Mistral 7B,relevance,5.0
+1555,Mistral 7B,relevance,5.0
+1560,Mistral 7B,relevance,5.0
+1570,Mistral 7B,relevance,5.0
+1590,Mistral 7B,relevance,5.0
+1610,Mistral 7B,relevance,5.0
+1693,Mistral 7B,relevance,5.0
+1697,Mistral 7B,relevance,5.0
+14,Mistral 7B,faithfulness,5.0
+32,Mistral 7B,faithfulness,4.0
+135,Mistral 7B,faithfulness,5.0
+162,Mistral 7B,faithfulness,5.0
+197,Mistral 7B,faithfulness,3.0
+230,Mistral 7B,faithfulness,5.0
+250,Mistral 7B,faithfulness,5.0
+257,Mistral 7B,faithfulness,4.0
+298,Mistral 7B,faithfulness,5.0
+328,Mistral 7B,faithfulness,4.0
+428,Mistral 7B,faithfulness,5.0
+430,Mistral 7B,faithfulness,4.0
+458,Mistral 7B,faithfulness,5.0
+544,Mistral 7B,faithfulness,5.0
+585,Mistral 7B,faithfulness,4.0
+598,Mistral 7B,faithfulness,5.0
+658,Mistral 7B,faithfulness,4.0
+685,Mistral 7B,faithfulness,5.0
+702,Mistral 7B,faithfulness,5.0
+742,Mistral 7B,faithfulness,5.0
+777,Mistral 7B,faithfulness,3.0
+823,Mistral 7B,faithfulness,5.0
+938,Mistral 7B,faithfulness,5.0
+972,Mistral 7B,faithfulness,5.0
+995,Mistral 7B,faithfulness,5.0
+1080,Mistral 7B,faithfulness,5.0
+1099,Mistral 7B,faithfulness,4.0
+1115,Mistral 7B,faithfulness,3.0
+1135,Mistral 7B,faithfulness,5.0
+1138,Mistral 7B,faithfulness,3.0
+1195,Mistral 7B,faithfulness,5.0
+1303,Mistral 7B,faithfulness,4.0
+1338,Mistral 7B,faithfulness,5.0
+1368,Mistral 7B,faithfulness,5.0
+1394,Mistral 7B,faithfulness,5.0
+1416,Mistral 7B,faithfulness,5.0
+1438,Mistral 7B,faithfulness,3.0
+1483,Mistral 7B,faithfulness,5.0
+1488,Mistral 7B,faithfulness,4.0
+1495,Mistral 7B,faithfulness,5.0
+1527,Mistral 7B,faithfulness,3.0
+1528,Mistral 7B,faithfulness,5.0
+1532,Mistral 7B,faithfulness,5.0
+1555,Mistral 7B,faithfulness,5.0
+1560,Mistral 7B,faithfulness,4.0
+1570,Mistral 7B,faithfulness,5.0
+1590,Mistral 7B,faithfulness,5.0
+1610,Mistral 7B,faithfulness,4.0
+1693,Mistral 7B,faithfulness,4.0
+1697,Mistral 7B,faithfulness,5.0
+14,Mistral 7B,aspect_coverage,5.0
+32,Mistral 7B,aspect_coverage,4.0
+135,Mistral 7B,aspect_coverage,5.0
+162,Mistral 7B,aspect_coverage,4.0
+197,Mistral 7B,aspect_coverage,5.0
+230,Mistral 7B,aspect_coverage,4.0
+250,Mistral 7B,aspect_coverage,5.0
+257,Mistral 7B,aspect_coverage,4.0
+298,Mistral 7B,aspect_coverage,5.0
+328,Mistral 7B,aspect_coverage,4.0
+428,Mistral 7B,aspect_coverage,5.0
+430,Mistral 7B,aspect_coverage,4.0
+458,Mistral 7B,aspect_coverage,5.0
+544,Mistral 7B,aspect_coverage,4.0
+585,Mistral 7B,aspect_coverage,5.0
+598,Mistral 7B,aspect_coverage,4.0
+658,Mistral 7B,aspect_coverage,5.0
+685,Mistral 7B,aspect_coverage,5.0
+702,Mistral 7B,aspect_coverage,5.0
+742,Mistral 7B,aspect_coverage,5.0
+777,Mistral 7B,aspect_coverage,4.0
+823,Mistral 7B,aspect_coverage,5.0
+938,Mistral 7B,aspect_coverage,5.0
+972,Mistral 7B,aspect_coverage,5.0
+995,Mistral 7B,aspect_coverage,5.0
+1080,Mistral 7B,aspect_coverage,5.0
+1099,Mistral 7B,aspect_coverage,4.0
+1115,Mistral 7B,aspect_coverage,4.0
+1135,Mistral 7B,aspect_coverage,5.0
+1138,Mistral 7B,aspect_coverage,5.0
+1195,Mistral 7B,aspect_coverage,4.0
+1303,Mistral 7B,aspect_coverage,4.0
+1338,Mistral 7B,aspect_coverage,5.0
+1368,Mistral 7B,aspect_coverage,5.0
+1394,Mistral 7B,aspect_coverage,4.0
+1416,Mistral 7B,aspect_coverage,5.0
+1438,Mistral 7B,aspect_coverage,5.0
+1483,Mistral 7B,aspect_coverage,5.0
+1488,Mistral 7B,aspect_coverage,5.0
+1495,Mistral 7B,aspect_coverage,5.0
+1527,Mistral 7B,aspect_coverage,5.0
+1528,Mistral 7B,aspect_coverage,4.0
+1532,Mistral 7B,aspect_coverage,5.0
+1555,Mistral 7B,aspect_coverage,5.0
+1560,Mistral 7B,aspect_coverage,5.0
+1570,Mistral 7B,aspect_coverage,5.0
+1590,Mistral 7B,aspect_coverage,5.0
+1610,Mistral 7B,aspect_coverage,5.0
+1693,Mistral 7B,aspect_coverage,5.0
+1697,Mistral 7B,aspect_coverage,5.0
+14,Mistral 7B,sentiment_consistency,5.0
+32,Mistral 7B,sentiment_consistency,5.0
+135,Mistral 7B,sentiment_consistency,5.0
+162,Mistral 7B,sentiment_consistency,4.0
+197,Mistral 7B,sentiment_consistency,4.0
+230,Mistral 7B,sentiment_consistency,5.0
+250,Mistral 7B,sentiment_consistency,5.0
+257,Mistral 7B,sentiment_consistency,4.0
+298,Mistral 7B,sentiment_consistency,5.0
+328,Mistral 7B,sentiment_consistency,5.0
+428,Mistral 7B,sentiment_consistency,5.0
+430,Mistral 7B,sentiment_consistency,5.0
+458,Mistral 7B,sentiment_consistency,5.0
+544,Mistral 7B,sentiment_consistency,5.0
+585,Mistral 7B,sentiment_consistency,5.0
+598,Mistral 7B,sentiment_consistency,5.0
+658,Mistral 7B,sentiment_consistency,4.0
+685,Mistral 7B,sentiment_consistency,5.0
+702,Mistral 7B,sentiment_consistency,5.0
+742,Mistral 7B,sentiment_consistency,5.0
+777,Mistral 7B,sentiment_consistency,4.0
+823,Mistral 7B,sentiment_consistency,5.0
+938,Mistral 7B,sentiment_consistency,5.0
+972,Mistral 7B,sentiment_consistency,5.0
+995,Mistral 7B,sentiment_consistency,5.0
+1080,Mistral 7B,sentiment_consistency,5.0
+1099,Mistral 7B,sentiment_consistency,5.0
+1115,Mistral 7B,sentiment_consistency,5.0
+1135,Mistral 7B,sentiment_consistency,5.0
+1138,Mistral 7B,sentiment_consistency,5.0
+1195,Mistral 7B,sentiment_consistency,5.0
+1303,Mistral 7B,sentiment_consistency,4.0
+1338,Mistral 7B,sentiment_consistency,5.0
+1368,Mistral 7B,sentiment_consistency,5.0
+1394,Mistral 7B,sentiment_consistency,5.0
+1416,Mistral 7B,sentiment_consistency,4.0
+1438,Mistral 7B,sentiment_consistency,4.0
+1483,Mistral 7B,sentiment_consistency,5.0
+1488,Mistral 7B,sentiment_consistency,5.0
+1495,Mistral 7B,sentiment_consistency,5.0
+1527,Mistral 7B,sentiment_consistency,5.0
+1528,Mistral 7B,sentiment_consistency,4.0
+1532,Mistral 7B,sentiment_consistency,5.0
+1555,Mistral 7B,sentiment_consistency,5.0
+1560,Mistral 7B,sentiment_consistency,5.0
+1570,Mistral 7B,sentiment_consistency,5.0
+1590,Mistral 7B,sentiment_consistency,5.0
+1610,Mistral 7B,sentiment_consistency,5.0
+1693,Mistral 7B,sentiment_consistency,5.0
+1697,Mistral 7B,sentiment_consistency,5.0
+14,Mistral 7B,readability,5.0
+32,Mistral 7B,readability,4.0
+135,Mistral 7B,readability,4.0
+162,Mistral 7B,readability,3.0
+197,Mistral 7B,readability,4.0
+230,Mistral 7B,readability,4.0
+250,Mistral 7B,readability,5.0
+257,Mistral 7B,readability,5.0
+298,Mistral 7B,readability,4.0
+328,Mistral 7B,readability,5.0
+428,Mistral 7B,readability,4.0
+430,Mistral 7B,readability,3.0
+458,Mistral 7B,readability,5.0
+544,Mistral 7B,readability,5.0
+585,Mistral 7B,readability,4.0
+598,Mistral 7B,readability,5.0
+658,Mistral 7B,readability,5.0
+685,Mistral 7B,readability,5.0
+702,Mistral 7B,readability,4.0
+742,Mistral 7B,readability,5.0
+777,Mistral 7B,readability,3.0
+823,Mistral 7B,readability,5.0
+938,Mistral 7B,readability,5.0
+972,Mistral 7B,readability,5.0
+995,Mistral 7B,readability,5.0
+1080,Mistral 7B,readability,5.0
+1099,Mistral 7B,readability,5.0
+1115,Mistral 7B,readability,5.0
+1135,Mistral 7B,readability,5.0
+1138,Mistral 7B,readability,5.0
+1195,Mistral 7B,readability,5.0
+1303,Mistral 7B,readability,5.0
+1338,Mistral 7B,readability,5.0
+1368,Mistral 7B,readability,5.0
+1394,Mistral 7B,readability,5.0
+1416,Mistral 7B,readability,5.0
+1438,Mistral 7B,readability,5.0
+1483,Mistral 7B,readability,4.0
+1488,Mistral 7B,readability,5.0
+1495,Mistral 7B,readability,5.0
+1527,Mistral 7B,readability,3.0
+1528,Mistral 7B,readability,5.0
+1532,Mistral 7B,readability,5.0
+1555,Mistral 7B,readability,5.0
+1560,Mistral 7B,readability,5.0
+1570,Mistral 7B,readability,4.0
+1590,Mistral 7B,readability,5.0
+1610,Mistral 7B,readability,4.0
+1693,Mistral 7B,readability,5.0
+1697,Mistral 7B,readability,5.0
+14,Gemma 2 2B,core_quality,3.75
+14,Mistral 7B,core_quality,5.0
+14,Phi-3 Mini,core_quality,3.5
+32,Gemma 2 2B,core_quality,4.25
+32,Mistral 7B,core_quality,4.5
+32,Phi-3 Mini,core_quality,4.75
+135,Gemma 2 2B,core_quality,4.75
+135,Mistral 7B,core_quality,5.0
+135,Phi-3 Mini,core_quality,4.0
+162,Gemma 2 2B,core_quality,4.0
+162,Mistral 7B,core_quality,4.25
+162,Phi-3 Mini,core_quality,3.75
+197,Gemma 2 2B,core_quality,4.25
+197,Mistral 7B,core_quality,4.25
+197,Phi-3 Mini,core_quality,4.25
+230,Gemma 2 2B,core_quality,4.5
+230,Mistral 7B,core_quality,4.75
+230,Phi-3 Mini,core_quality,4.75
+250,Gemma 2 2B,core_quality,5.0
+250,Mistral 7B,core_quality,5.0
+250,Phi-3 Mini,core_quality,5.0
+257,Gemma 2 2B,core_quality,3.5
+257,Mistral 7B,core_quality,4.25
+257,Phi-3 Mini,core_quality,4.25
+298,Gemma 2 2B,core_quality,4.75
+298,Mistral 7B,core_quality,5.0
+298,Phi-3 Mini,core_quality,5.0
+328,Gemma 2 2B,core_quality,3.75
+328,Mistral 7B,core_quality,4.5
+328,Phi-3 Mini,core_quality,3.0
+428,Gemma 2 2B,core_quality,5.0
+428,Mistral 7B,core_quality,5.0
+428,Phi-3 Mini,core_quality,4.5
+430,Gemma 2 2B,core_quality,4.5
+430,Mistral 7B,core_quality,4.5
+430,Phi-3 Mini,core_quality,4.5
+458,Gemma 2 2B,core_quality,4.5
+458,Mistral 7B,core_quality,5.0
+458,Phi-3 Mini,core_quality,4.75
+544,Gemma 2 2B,core_quality,4.5
+544,Mistral 7B,core_quality,4.75
+544,Phi-3 Mini,core_quality,4.25
+585,Gemma 2 2B,core_quality,5.0
+585,Mistral 7B,core_quality,4.75
+585,Phi-3 Mini,core_quality,4.75
+598,Gemma 2 2B,core_quality,5.0
+598,Mistral 7B,core_quality,4.75
+598,Phi-3 Mini,core_quality,5.0
+658,Gemma 2 2B,core_quality,3.25
+658,Mistral 7B,core_quality,4.5
+658,Phi-3 Mini,core_quality,3.75
+685,Gemma 2 2B,core_quality,4.5
+685,Mistral 7B,core_quality,5.0
+685,Phi-3 Mini,core_quality,4.75
+702,Gemma 2 2B,core_quality,4.5
+702,Mistral 7B,core_quality,5.0
+702,Phi-3 Mini,core_quality,5.0
+742,Gemma 2 2B,core_quality,5.0
+742,Mistral 7B,core_quality,5.0
+742,Phi-3 Mini,core_quality,5.0
+777,Gemma 2 2B,core_quality,4.5
+777,Mistral 7B,core_quality,4.0
+777,Phi-3 Mini,core_quality,3.75
+823,Gemma 2 2B,core_quality,5.0
+823,Mistral 7B,core_quality,5.0
+823,Phi-3 Mini,core_quality,4.75
+938,Gemma 2 2B,core_quality,4.75
+938,Mistral 7B,core_quality,5.0
+938,Phi-3 Mini,core_quality,5.0
+972,Gemma 2 2B,core_quality,5.0
+972,Mistral 7B,core_quality,5.0
+972,Phi-3 Mini,core_quality,3.5
+995,Gemma 2 2B,core_quality,4.5
+995,Mistral 7B,core_quality,5.0
+995,Phi-3 Mini,core_quality,4.5
+1080,Gemma 2 2B,core_quality,4.75
+1080,Mistral 7B,core_quality,5.0
+1080,Phi-3 Mini,core_quality,4.5
+1099,Gemma 2 2B,core_quality,5.0
+1099,Mistral 7B,core_quality,4.5
+1099,Phi-3 Mini,core_quality,5.0
+1115,Gemma 2 2B,core_quality,4.5
+1115,Mistral 7B,core_quality,4.25
+1115,Phi-3 Mini,core_quality,4.75
+1135,Gemma 2 2B,core_quality,4.75
+1135,Mistral 7B,core_quality,5.0
+1135,Phi-3 Mini,core_quality,4.25
+1138,Gemma 2 2B,core_quality,4.0
+1138,Mistral 7B,core_quality,4.5
+1138,Phi-3 Mini,core_quality,3.75
+1195,Gemma 2 2B,core_quality,4.75
+1195,Mistral 7B,core_quality,4.75
+1195,Phi-3 Mini,core_quality,4.5
+1303,Gemma 2 2B,core_quality,5.0
+1303,Mistral 7B,core_quality,4.25
+1303,Phi-3 Mini,core_quality,4.75
+1338,Gemma 2 2B,core_quality,5.0
+1338,Mistral 7B,core_quality,5.0
+1338,Phi-3 Mini,core_quality,5.0
+1368,Gemma 2 2B,core_quality,4.75
+1368,Mistral 7B,core_quality,5.0
+1368,Phi-3 Mini,core_quality,4.75
+1394,Gemma 2 2B,core_quality,4.5
+1394,Mistral 7B,core_quality,4.75
+1394,Phi-3 Mini,core_quality,5.0
+1416,Gemma 2 2B,core_quality,5.0
+1416,Mistral 7B,core_quality,4.75
+1416,Phi-3 Mini,core_quality,4.75
+1438,Gemma 2 2B,core_quality,4.75
+1438,Mistral 7B,core_quality,4.25
+1438,Phi-3 Mini,core_quality,5.0
+1483,Gemma 2 2B,core_quality,5.0
+1483,Mistral 7B,core_quality,5.0
+1483,Phi-3 Mini,core_quality,4.25
+1488,Gemma 2 2B,core_quality,4.25
+1488,Mistral 7B,core_quality,4.75
+1488,Phi-3 Mini,core_quality,5.0
+1495,Gemma 2 2B,core_quality,5.0
+1495,Mistral 7B,core_quality,5.0
+1495,Phi-3 Mini,core_quality,5.0
+1527,Gemma 2 2B,core_quality,4.5
+1527,Mistral 7B,core_quality,4.5
+1527,Phi-3 Mini,core_quality,4.0
+1528,Gemma 2 2B,core_quality,4.25
+1528,Mistral 7B,core_quality,4.5
+1528,Phi-3 Mini,core_quality,5.0
+1532,Gemma 2 2B,core_quality,5.0
+1532,Mistral 7B,core_quality,5.0
+1532,Phi-3 Mini,core_quality,5.0
+1555,Gemma 2 2B,core_quality,4.0
+1555,Mistral 7B,core_quality,5.0
+1555,Phi-3 Mini,core_quality,5.0
+1560,Gemma 2 2B,core_quality,5.0
+1560,Mistral 7B,core_quality,4.75
+1560,Phi-3 Mini,core_quality,4.75
+1570,Gemma 2 2B,core_quality,4.5
+1570,Mistral 7B,core_quality,5.0
+1570,Phi-3 Mini,core_quality,5.0
+1590,Gemma 2 2B,core_quality,5.0
+1590,Mistral 7B,core_quality,5.0
+1590,Phi-3 Mini,core_quality,5.0
+1610,Gemma 2 2B,core_quality,4.0
+1610,Mistral 7B,core_quality,4.75
+1610,Phi-3 Mini,core_quality,4.75
+1693,Gemma 2 2B,core_quality,5.0
+1693,Mistral 7B,core_quality,4.75
+1693,Phi-3 Mini,core_quality,5.0
+1697,Gemma 2 2B,core_quality,4.5
+1697,Mistral 7B,core_quality,5.0
+1697,Phi-3 Mini,core_quality,4.25

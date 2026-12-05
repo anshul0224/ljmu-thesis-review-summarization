@@ -1,0 +1,121 @@
+Loaded 900 summaries (300 groups x 3 models)
+Groups also in the 50-group evaluation file: 50
+
+======================================================================
+INFERENCE TIME
+======================================================================
+model                 Phi-3 Mini  Gemma 2 2B  Mistral 7B
+n                            300         300         300
+mean_sec                    14.6        7.71       41.67
+mean_95ci_low              13.73        7.29       37.28
+mean_95ci_high             15.53        8.15        46.3
+sd_sec                      8.01        3.87        39.7
+cv_pct                      54.8        50.1        95.3
+median_sec                  12.5        6.74       28.72
+q1_sec                      9.24        5.05       17.64
+q3_sec                     17.64        9.21        54.4
+iqr_sec                      8.4        4.16       36.76
+min_sec                     4.08         2.0        5.55
+max_sec                     53.0       24.31      331.82
+total_minutes               73.0        38.6       208.3
+first_group_time_sec       22.56        12.9      136.33
+extreme_outliers               3           1           4
+  table  -> table_M1_inference_time_stats.csv
+
+  Extreme outliers (above Q3 + 3 x IQR):
+  Phi-3 Mini: > 42.9 s -> group 162 (44.0 s, 272 input words), group 453 (53.0 s, 306 input words), group 1146 (45.5 s, 220 input words)
+  Gemma 2 2B: > 21.7 s -> group 526 (24.3 s, 290 input words)
+  Mistral 7B: > 164.7 s -> group 1146 (270.1 s, 220 input words), group 1176 (331.8 s, 68 input words), group 1294 (198.2 s, 31 input words), group 1351 (265.4 s, 248 input words)
+
+              comparison  ratio_of_means  ratio_of_medians
+Gemma 2 2B vs Phi-3 Mini            0.53              0.54
+Mistral 7B vs Phi-3 Mini            2.85              2.30
+Mistral 7B vs Gemma 2 2B            5.40              4.26
+  (ratio > 1: the first-named model is slower; < 1: faster)
+  table  -> table_M2_relative_speed.csv
+  figure -> fig_M1_inference_time_boxplot.png
+
+======================================================================
+WHAT DRIVES INFERENCE TIME
+======================================================================
+     model  rho_input_words_vs_time       p_input  rho_summary_words_vs_time    p_summary  rho_group_size_vs_time  p_group_size
+Phi-3 Mini                    0.914 1.619629e-118                      0.842 7.417974e-82                   0.239      0.000029
+Gemma 2 2B                    0.893 2.140260e-105                      0.875 7.446079e-96                   0.205      0.000347
+Mistral 7B                    0.782  4.954610e-63                      0.791 1.101749e-65                   0.173      0.002585
+  table  -> table_M4_time_correlations.csv
+
+     model  group_size  groups  mean_sec  median_sec
+Phi-3 Mini           2     232     13.59       11.43
+Phi-3 Mini           3      44     16.65       14.92
+Phi-3 Mini           4      14     19.43       18.51
+Phi-3 Mini           5      10     22.47       16.64
+Gemma 2 2B           2     232      7.31        6.44
+Gemma 2 2B           3      44      8.16        7.22
+Gemma 2 2B           4      14     10.96       10.86
+Gemma 2 2B           5      10     10.68       10.11
+Mistral 7B           2     232     37.80       26.93
+Mistral 7B           3      44     51.91       31.01
+Mistral 7B           4      14     72.48       69.47
+Mistral 7B           5      10     43.19       42.51
+  table  -> table_M5_time_by_group_size.csv
+  figure -> fig_M2_time_vs_input_length.png
+  figure -> fig_M3_time_by_group_size.png
+
+======================================================================
+OUTPUT CHARACTERISTICS
+======================================================================
+model                        Phi-3 Mini  Gemma 2 2B  Mistral 7B
+summary_words_mean                 30.5        29.5        41.0
+summary_words_sd                   13.5        12.2        21.3
+summary_words_median               27.5        28.0        38.0
+summary_words_min                    11           7           8
+summary_words_max                   110          72         112
+compression_ratio_median           0.53        0.53        0.69
+summaries_longer_than_input          42          31          54
+novel_bigram_pct_mean              90.8        88.1        89.0
+longest_copy_words_median           2.0         2.0         3.0
+longest_copy_words_max               11          10          11
+output_words_per_sec_median        2.26        4.15        1.31
+  compression ratio = summary words / input words; novel bigrams = % of summary word pairs
+  not found in the input; words/sec includes prompt processing (time was measured around llm()).
+  table  -> table_M6_output_characteristics.csv
+  figure -> fig_M4_summary_length_boxplot.png
+
+======================================================================
+PAIRED SIGNIFICANCE TESTS (same 300 groups for every model)
+======================================================================
+  inference_time_sec: Friedman chi2 = 593.576, df = 2, p < 0.001, Kendall's W = 0.9893
+     Phi-3 Mini vs Gemma 2 2B: W = 0.0, Holm p < 0.001, r_rb = 1.0, Phi-3 Mini higher in 300/300 groups
+     Phi-3 Mini vs Mistral 7B: W = 144.0, Holm p < 0.001, r_rb = -0.9936, Phi-3 Mini higher in 3/300 groups
+     Gemma 2 2B vs Mistral 7B: W = 0.0, Holm p < 0.001, r_rb = -1.0, Gemma 2 2B higher in 0/300 groups
+  summary_words: Friedman chi2 = 118.799, df = 2, p < 0.001, Kendall's W = 0.198
+     Phi-3 Mini vs Gemma 2 2B: W = 19606.5, Holm p = 0.395, r_rb = 0.0577, Phi-3 Mini higher in 156/300 groups
+     Phi-3 Mini vs Mistral 7B: W = 6834.5, Holm p < 0.001, r_rb = -0.6715, Phi-3 Mini higher in 74/300 groups
+     Gemma 2 2B vs Mistral 7B: W = 5737.0, Holm p < 0.001, r_rb = -0.7262, Gemma 2 2B higher in 64/300 groups
+  r_rb (matched-pairs rank-biserial) > 0 means model_1 has the higher values; |r| ~0.1 small, ~0.3 medium, ~0.5 large
+  table  -> table_M3a_friedman_tests.csv
+  table  -> table_M3b_pairwise_wilcoxon.csv
+
+======================================================================
+RULE-BASED OUTPUT CHECKS
+======================================================================
+model                         Phi-3 Mini  Gemma 2 2B  Mistral 7B
+summaries                            300         300         300
+template_token_leak_n                  4           0           0
+template_token_leak_pct             1.33         0.0         0.0
+meta_text_n                            0          15           0
+meta_text_pct                        0.0         5.0         0.0
+markdown_formatting_n                  1          14           0
+markdown_formatting_pct             0.33        4.67         0.0
+no_final_punctuation_n                 1          14           1
+no_final_punctuation_pct            0.33        4.67        0.33
+long_verbatim_copy_n                   0           0           0
+long_verbatim_copy_pct               0.0         0.0         0.0
+any_flag_n                             5          15           1
+any_flag_pct                        1.67         5.0        0.33
+flagged_in_evaluation_sample           0           1           0
+  table  -> table_M7_output_checks.csv
+  These are automatic pattern checks. Read flagged_outputs.csv before reporting them -
+  a summary can be flagged for more than one reason.
+  table  -> flagged_outputs.csv
+  figure -> fig_M5_output_checks.png

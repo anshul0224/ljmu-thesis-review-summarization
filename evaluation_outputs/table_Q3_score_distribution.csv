@@ -1,0 +1,16 @@
+﻿measure,model,n,pct_1,pct_2,pct_3,pct_4,pct_5
+relevance,Phi-3 Mini,50,0.0,0.0,0.0,4.0,96.0
+relevance,Gemma 2 2B,50,0.0,0.0,0.0,4.0,96.0
+relevance,Mistral 7B,50,0.0,0.0,0.0,2.0,98.0
+faithfulness,Phi-3 Mini,50,0.0,6.0,10.0,26.0,58.0
+faithfulness,Gemma 2 2B,50,0.0,2.0,10.0,28.0,60.0
+faithfulness,Mistral 7B,50,0.0,0.0,12.0,24.0,64.0
+aspect_coverage,Phi-3 Mini,50,0.0,0.0,14.0,36.0,50.0
+aspect_coverage,Gemma 2 2B,50,0.0,0.0,12.0,44.0,44.0
+aspect_coverage,Mistral 7B,50,0.0,0.0,0.0,30.0,70.0
+sentiment_consistency,Phi-3 Mini,50,0.0,0.0,14.0,16.0,70.0
+sentiment_consistency,Gemma 2 2B,50,0.0,0.0,14.0,16.0,70.0
+sentiment_consistency,Mistral 7B,50,0.0,0.0,0.0,18.0,82.0
+readability,Phi-3 Mini,50,0.0,0.0,0.0,18.0,82.0
+readability,Gemma 2 2B,50,0.0,0.0,4.0,14.0,82.0
+readability,Mistral 7B,50,0.0,0.0,8.0,22.0,70.0

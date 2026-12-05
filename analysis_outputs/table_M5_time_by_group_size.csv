@@ -1,0 +1,13 @@
+﻿model,group_size,groups,mean_sec,median_sec
+Phi-3 Mini,2,232,13.59,11.43
+Phi-3 Mini,3,44,16.65,14.92
+Phi-3 Mini,4,14,19.43,18.51
+Phi-3 Mini,5,10,22.47,16.64
+Gemma 2 2B,2,232,7.31,6.44
+Gemma 2 2B,3,44,8.16,7.22
+Gemma 2 2B,4,14,10.96,10.86
+Gemma 2 2B,5,10,10.68,10.11
+Mistral 7B,2,232,37.8,26.93
+Mistral 7B,3,44,51.91,31.01
+Mistral 7B,4,14,72.48,69.47
+Mistral 7B,5,10,43.19,42.51

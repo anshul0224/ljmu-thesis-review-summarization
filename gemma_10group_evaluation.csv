@@ -1,0 +1,11 @@
+﻿group_id,model,relevance,faithfulness,aspect_coverage,sentiment_consistency,overall_mean,inference_time_sec
+1,Gemma 2 2B Instruct Q4_K_M,5,5,5,5,5.0,41.03
+2,Gemma 2 2B Instruct Q4_K_M,5,5,5,5,5.0,30.81
+3,Gemma 2 2B Instruct Q4_K_M,4,4,4,5,4.25,13.28
+4,Gemma 2 2B Instruct Q4_K_M,5,5,5,5,5.0,28.24
+5,Gemma 2 2B Instruct Q4_K_M,4,5,5,5,4.75,24.23
+6,Gemma 2 2B Instruct Q4_K_M,5,5,4,5,4.75,6.51
+7,Gemma 2 2B Instruct Q4_K_M,4,3,2,4,3.25,25.69
+8,Gemma 2 2B Instruct Q4_K_M,5,5,4,5,4.75,18.31
+9,Gemma 2 2B Instruct Q4_K_M,5,5,4,5,4.75,6.04
+10,Gemma 2 2B Instruct Q4_K_M,5,5,5,5,5.0,17.99
